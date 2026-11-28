@@ -35,6 +35,16 @@
       "featured": true
     },
     {
+      "id": "keeprod",
+      "title": "KeepRod",
+      "url": "https://keeprod.vercel.app",
+      "description": "Shared EV garage and predictive maintenance logbook for Thai families, featuring service intervals, compliance reminders, and slip-scanning expense tracking.",
+      "category": "Web App",
+      "year": "2026",
+      "status": "live",
+      "featured": true
+    },
+    {
       "id": "lohakij",
       "title": "S.B. Lohakij Co., Ltd.",
       "url": "https://lohakij.vercel.app",
