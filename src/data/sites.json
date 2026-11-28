@@ -60,6 +60,15 @@
       "category": "Portfolio",
       "year": "2026",
       "status": "live"
+    },
+    {
+      "id": "todolist",
+      "title": "Couple Task Hub",
+      "url": "https://todolist-guyver.vercel.app",
+      "description": "Clean shared productivity and task management web app designed for couples to organize daily tasks together.",
+      "category": "Web App",
+      "year": "2026",
+      "status": "live"
     }
   ]
 }
