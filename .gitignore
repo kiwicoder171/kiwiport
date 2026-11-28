@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+AGENTS.md
+GEMINI.md
+CONTEXT.md
+DESIGN_DNA.md

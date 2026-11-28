@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-paper: #FAF9F6;
+    --bg-surface: #F3F1EB;
+    --ink-primary: #181715;
+    --ink-secondary: #66635B;
+    --ink-tertiary: #918D83;
+    --border-hairline: #E5E2D9;
+    --ease-out-snappy: cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-serif-editorial {
+  font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+}
+
+.font-mono-meta {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Tactile press feedback (Emil Kowalski design engineering principles) */
+.pressable {
+  transition: transform 150ms var(--ease-out-snappy),
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.pressable:active {
+  transform: scale(0.975);
+}
+
+/* Row hover transitions gated behind fine pointer devices */
+.site-row {
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.site-row-arrow {
+  transition: transform 180ms var(--ease-out-snappy), color 180ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .site-row:hover {
+    background-color: var(--bg-surface);
+  }
+
+  .site-row:hover .site-row-arrow {
+    transform: translate(2px, -2px);
+    color: var(--ink-primary);
+  }
+}
+
+/* Subtle initial entrance stagger — short delays, non-blocking */
+@keyframes editorialReveal {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-row {
+  opacity: 0;
+  animation: editorialReveal 260ms var(--ease-out-snappy) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-row {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+
+  .pressable:active {
+    transform: none;
+  }
+
+  .site-row:hover .site-row-arrow {
+    transform: none;
+  }
+}

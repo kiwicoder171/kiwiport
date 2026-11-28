@@ -1,0 +1,65 @@
+{
+  "profile": {
+    "name": "Kiwi",
+    "handle": "@kiwicoder171",
+    "role": "Web Developer & Interface Designer",
+    "location": "Bangkok, Thailand",
+    "bio": "A curated index of the websites, web apps, and client projects I have designed and published.",
+    "availability": "Available for select projects",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/kiwicoder171"
+      }
+    ]
+  },
+  "sites": [
+    {
+      "id": "ngonlam",
+      "title": "Ngon Lam (หง่อนหลำ)",
+      "url": "https://ngonlambkk.com",
+      "description": "Authentic Vietnamese restaurant website in Chula Soi 9, Bangkok, built around warm editorial photography and menu presentation.",
+      "category": "Client Site",
+      "year": "2026",
+      "status": "live",
+      "featured": true
+    },
+    {
+      "id": "vaccinebook",
+      "title": "VaccineBook",
+      "url": "https://vaccinebook.vercel.app",
+      "description": "Digital family vaccination record for Thai households with Department of Disease Control schedule tracking and coverage checks.",
+      "category": "Web App",
+      "year": "2026",
+      "status": "live",
+      "featured": true
+    },
+    {
+      "id": "lohakij",
+      "title": "S.B. Lohakij Co., Ltd.",
+      "url": "https://lohakij.vercel.app",
+      "description": "Corporate web presence for an industrial scrap metal trading and auction company in Thailand.",
+      "category": "Client Site",
+      "year": "2026",
+      "status": "live"
+    },
+    {
+      "id": "boardgamezaa",
+      "title": "BoardgameZaa",
+      "url": "https://boardgamezaa.vercel.app",
+      "description": "Online multiplayer boardgame hub for playing Spyfall, Avalon, and party games with friends via instant invite links.",
+      "category": "Web App",
+      "year": "2026",
+      "status": "live"
+    },
+    {
+      "id": "linport",
+      "title": "Lin — A Collection of Works",
+      "url": "https://linport.vercel.app",
+      "description": "Curated illustration portfolio showcasing original characters, visual storytelling, and personal art projects.",
+      "category": "Portfolio",
+      "year": "2026",
+      "status": "live"
+    }
+  ]
+}
